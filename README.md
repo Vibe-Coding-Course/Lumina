@@ -1,2 +1,2 @@
-# Pac-Man
+# Lumina
 Game Pac Man created by Claude
